@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Tasks</h1>
+        
+        <!-- Form Input -->
+        <form id="todo-form">
+            <div class="input-group">
+                <input type="text" id="todo-input" placeholder="Apa yang ingin dikerjakan?" required>
+                <input type="date" id="date-input" required>
+                <button type="submit" id="add-btn">Tambah</button>
+            </div>
+            <p id="error-msg" class="error"></p>
+        </form>
+
+        <!-- Filter -->
+        <div class="filter-container">
+            <label for="filter-select">Filter:</label>
+            <select id="filter-select">
+                <option value="all">Semua</option>
+                <option value="completed">Selesai</option>
+                <option value="uncompleted">Belum Selesai</option>
+            </select>
+        </div>
+
+        <!-- Display List -->
+        <ul id="todo-list"></ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
